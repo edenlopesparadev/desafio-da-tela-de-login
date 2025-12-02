@@ -1,58 +1,58 @@
-.body{
+.body {
     background-color: rgb(255, 255, 255);
     position: absolute;
     top: 14%;
     left: 22%;
     font-family: Arial, Helvetica, sans-serif;
-    padding: none;   
+    padding: none;
 }
 
-.vou-alinhar{
+.vou-alinhar {
     padding: 50px;
     display: flex;
     justify-content: center;
 }
 
-.bem{
+.bem {
     display: flex;
     justify-content: center;
 }
 
-.vindo{
+.vindo {
     display: flex;
     justify-content: center;
 }
 
-.cad{
+.cad {
     display: flex;
     justify-content: center;
 }
 
-.do-resto{
+.do-resto {
     border-radius: 15px;
     background-color: rgb(255, 255, 255);
     width: 400px;
-    height: 380px;    
+    height: 380px;
 }
 
- .da-imagem{
+.da-imagem {
     display: flex;
     justify-content: center;
- }
+}
 
- .email{
+.email {
     width: 90%;
     background-color: rgb(200, 200, 200);
     border-radius: 15px;
- }
+}
 
-.sen{
-   width: 90%;
-    background-color:rgb(200, 200, 200);
+.sen {
+    width: 90%;
+    background-color: rgb(200, 200, 200);
     border-radius: 15px;
 }
 
-.button{
+.button {
     color: white;
     background-color: rgb(0, 0, 0);
     width: 90%;
